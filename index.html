@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | Frontend quiz app</title>
+</head>
+
+<body>
+
+  <div class="app-container">
+
+    <nav class="global-header">
+      <div id="quiz-header-identity">
+      </div>
+
+      <div class="theme-controls">
+        <img src="./assets/images/icon-sun-dark.svg" id="sun-icon" alt="">
+        <div class="toggle-switch" id="theme-toggle">
+          <div class="toggle-ball"></div>
+        </div>
+        <img src="./assets/images/icon-moon-dark.svg" id="moon-icon" alt="">
+      </div>
+    </nav>
+
+    <main id="start-screen" class="app-screen">
+      <section class="intro-box">
+        <h1>Welcome to the <span>Frontend Quiz!</span></h1>
+        <p>Pick a subject to get started.</p>
+      </section>
+
+      <section class="menu-box">
+        <button class="choice-btn" id="html">
+          <div class="icon-box">
+            <img src="assets/images/icon-html.svg" alt="">
+          </div>
+          <span>HTML</span>
+        </button>
+        <button class="choice-btn" id="css">
+          <div class="icon-box">
+            <img src="assets/images/icon-css.svg" alt="">
+          </div>
+          <span>CSS</span>
+        </button>
+        <button class="choice-btn" id="js">
+          <div class="icon-box">
+            <img src="assets/images/icon-js.svg" alt="">
+          </div>
+          <span>JavaScript</span>
+        </button>
+        <button class="choice-btn" id="accessibility">
+          <div class="icon-box">
+            <img src="assets/images/icon-accessibility.svg" alt="">
+          </div>
+          <span>Accessibility</span>
+        </button>
+      </section>
+    </main>
+
+    <section id="quiz-screen" class="app-screen hidden">
+      <div class="question-container">
+        <p class="question-count">Question <span>1</span> of 10</p>
+        <h2 id="question-text">The question text will load here...</h2>
+
+        <div class="progress-bar">
+          <div class="progress-fill"></div>
+        </div>
+      </div>
+
+      <div class="options-menu">
+        <button class="option-btn"><span>A</span>
+          <p>Answer Choice 1</p>
+        </button>
+        <button class="option-btn"><span>B</span>
+          <p>Answer Choice 2</p>
+        </button>
+        <button class="option-btn"><span>C</span>
+          <p>Answer Choice 3</p>
+        </button>
+        <button class="option-btn"><span>D</span>
+          <p>Answer Choice 4</p>
+        </button>
+        <div class="error-message" style="visibility: hidden;">
+          <img src="assets/images/icon-error.svg" alt="Error">
+          <p>Please select an answer</p>
+        </div>
+
+        <button class="submit-btn">Submit Answer</button>
+      </div>
+    </section>
+
+    <section id="results-screen" class="app-screen hidden">
+      <div class="results-text">
+        <h1>Quiz completed <span>You scored...</span></h1>
+      </div>
+
+      <div class="results-container">
+        <div class="score-card">
+          <div id="result-category">
+          </div>
+          <p class="final-score">10</p>
+          <p class="score-total-text">out of 10</p>
+        </div>
+
+        <button class="play-again-btn">Play Again</button>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
